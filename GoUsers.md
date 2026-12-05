@@ -1490,6 +1490,7 @@ or file a [PR updating the file in Github](https://github.com/golang/wiki/blob/m
 - [Monzo](https://monzo.com/) - [github](https://github.com/monzo), [blog](https://monzo.com/blog/2016/09/19/building-a-modern-bank-backend/)
 - [New Bamboo](https://www.new-bamboo.co.uk) - [blog](https://blog.new-bamboo.co.uk/2013/09/17/micro-network-daemons-in-go)
 - [News UK](https://www.news.co.uk)
+- [Oreon IT](https://www.oreonit.com/) - [github](https://github.com/oreondev)
 - [oyato cloud](https://oyatocloud.com) - [github](https://github.com/oyato)
 - [Paymentsense](https://www.paymentsense.com) - Data team
 - [Printer Central](https://www.printercentral.co.uk/)
