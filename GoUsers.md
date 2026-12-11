@@ -1778,6 +1778,7 @@ or file a [PR updating the file in Github](https://github.com/golang/wiki/blob/m
 - [NetApp](https://netapp.io/) - [github](https://github.com/NetApp?utf8=%E2%9C%93&q=&type=&language=go)
 - [Netflix](https://www.netflix.com) - [github](https://github.com/Netflix/rend), [blog](https://techblog.netflix.com/2016/05/application-data-caching-using-ssds.html)
 - [New Relic](https://newrelic.com/) - [HN](https://news.ycombinator.com/item?id=10661031)
+- [New Wave Devs](https://newwavedevs.com/hire-golang-developers/) - senior Go engineers for product teams
 - [New York Times](https://nyt.com/) - [source](https://open.blogs.nytimes.com/2014/07/10/emr-streaming-in-go/?_php=true&_type=blogs&_r=0)
 - [News Corp](https://newscorp.com/)
 - [Newspaper](https://www.newspaper.io/) - [source](https://angel.co/newspaperio)
