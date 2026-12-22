@@ -144,8 +144,8 @@ Here are some of the places where you can find Gophers online. To get a sense of
 ## Additional Go Programming Wikis
 
 - AI
-  - [AI](AI) - Accessing AI (Artificial Intelligence) and LLM (Large
-    Language Model) services from Go
+  - [AI](AI) - Building AI applications, agents, and infrastructure in Go,
+    and using AI coding agents on Go repositories
 
 - Concurrency
   - [Timeouts](Timeouts) - Abandon async calls that take too long
