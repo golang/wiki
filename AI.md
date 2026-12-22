@@ -411,6 +411,7 @@ codebases:
 - [The Death and Rebirth of MCP](https://danicat.dev/posts/the-death-and-rebirth-of-mcp/)
   by Daniela Petruzalek (December 2026): Practical look at MCP tool-schema
   token cost, CLIs, and agent skills.
+- [My thoughts on sandboxing agents](https://patel.codes/words/my-thoughts-on-sandboxing-agents.html) by Neal Patel (September 2026): An alternate way to think about running agents safely.
 - [Thoughts on starting new projects with LLM agents](https://eli.thegreenplace.net/2026/thoughts-on-starting-new-projects-with-llm-agents)
   by Eli Bendersky (June 2026): Lessons from building a Go WebAssembly toolkit
   with coding agents.
