@@ -1186,7 +1186,9 @@ or file a [PR updating the file in Github](https://github.com/golang/wiki/blob/m
 ### Pakistan
 
 - [Datum Brain](https://datumbrain.com) - [github](https://github.com/datumbrain) - AI, data science, big data analytics and IoT company
+- [InternetData](https://internetdata.io/?utm_source=go-wiki&utm_medium=referral&utm_campaign=listing) - [github](https://github.com/internetdata) - IP address, ASN and domain data, with a CLI and API in Go
 - [TalkShot ](https://talkshot.com) - Social Networking based on Live events
+- [VPNDetection](https://vpndetection.io/?utm_source=go-wiki&utm_medium=referral&utm_campaign=listing) - [github](https://github.com/vpndetection-io) - VPN, proxy and hosting IP detection, with a CLI and API in Go
 
 ### Philippines
 
