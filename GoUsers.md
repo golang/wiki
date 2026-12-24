@@ -28,6 +28,7 @@ or file a [PR updating the file in Github](https://github.com/golang/wiki/blob/m
 - [Croatia](#croatia)
 - [Colombia](#colombia)
 - [Denmark](#denmark)
+- [Egypt](#egypt)
 - [Estonia](#estonia)
 - [Finland](#finland)
 - [France](#france)
@@ -393,6 +394,11 @@ or file a [PR updating the file in Github](https://github.com/golang/wiki/blob/m
 - [SYBO Games](https://sybogames.com)
 - [Vivino](https://www.vivino.com)
 - [ZeroNorth](https://zeronorth.com/)
+
+### Egypt
+
+- [ArabyBot](https://arabybot.com) - Business messaging platform from Cairo. Its API client for WhatsApp messages and its webhook checker are written in Go. - [github](https://github.com/arabybot)
+- [ArabyHost](https://arabyhost.com/en/) - Web hosting and domains from Cairo. The client for its domain reseller API and its DNS challenge provider are written in Go. - [github](https://github.com/arabyhost)
 
 ### Estonia
 
