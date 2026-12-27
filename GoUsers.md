@@ -1327,6 +1327,7 @@ or file a [PR updating the file in Github](https://github.com/golang/wiki/blob/m
 
 ### Sweden
 
+- [A Tale for You](https://www.ataleforyou.com) - Personalised picture books with the child as the main character.
 - [Abios](https://abiosgaming.com/) - The world's most trusted esports API.
 - [Booli](https://www.booli.se/)
 - [Digital Route](https://www.digitalroute.com)
