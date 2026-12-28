@@ -65,7 +65,7 @@ Drivers for Go's sql package include:
 - **SQLite**: (pure go): https://modernc.org/sqlite
 - **SQLite**: (pure go): https://github.com/ncruces/go-sqlite3
 - **SQLite**: (uses cgo): https://github.com/rsc/sqlite
-- **SingleStore**: Use any MySQL driver
+- **SingleStore**: (pure Go): https://github.com/singlestore-labs/go-singlestore-driver
 - **Snowflake** (pure Go): https://github.com/snowflakedb/gosnowflake
 - **Sybase ASE** (pure go): https://github.com/thda/tds
 - **Sybase SQL Anywhere**: https://github.com/a-palchikov/sqlago
