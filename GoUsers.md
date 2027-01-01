@@ -1699,6 +1699,7 @@ or file a [PR updating the file in Github](https://github.com/golang/wiki/blob/m
 - [HER](https://weareher.com/)
 - [Heroku](https://heroku.com/) - [Go blog post](https://go.dev/blog/2011/04/go-at-heroku.html), [news](https://www.theregister.co.uk/2011/05/05/google_go/)
 - [Hewlett Packard Enterprise](https://hpe.com) - [GitHub](https://github.com/HewlettPackard)
+- [Hi Anna](https://www.hianna.ai) - an AI assistant for families. The service behind its live chat is written in Go.
 - [Home24](https://www.home24.de) - [github](https://github.com/home24)
 - [Honeywell](https://www.honeywell.com)
 - [Hooklift](https://github.com/hooklift) - [github](https://github.com/hooklift)
